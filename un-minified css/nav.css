@@ -548,11 +548,13 @@ body.nav-open {
 .mail img {
   width: 1.33rem;
   height: 1.33rem;
+  pointer-events:none;
 }
 
 .insta img {
   width: 1rem;
   height: 1rem;
+  pointer-events: none;
 }
 
 /* Completely removed original .bg-video property definitions from here */

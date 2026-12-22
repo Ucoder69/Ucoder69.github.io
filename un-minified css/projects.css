@@ -94,7 +94,7 @@ main{
 .box-container{
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     flex-wrap: nowrap;
     margin: 0.7rem;
     gap: 0.8rem;
@@ -117,6 +117,7 @@ main{
 .github{
     width: 20px;
     height: 20px;
+    pointer-events: none;
 }
 [data-theme="dark"] .proj {
     box-shadow: 0 12px 24px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255, 255, 255, 0.25);
