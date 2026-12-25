@@ -170,7 +170,10 @@ header h1 {
   gap: .75rem;
   z-index: 1002;
 }
-
+.dark-icon img{
+  width: auto;
+  height:55px;
+}
 .dark-mode-toggle {
   background-color: #aed6f0;
   border: none;
