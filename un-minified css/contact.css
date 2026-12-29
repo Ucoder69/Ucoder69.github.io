@@ -123,6 +123,10 @@ button {
     background: #7c6ae6;
     color: #fff;
 }
+.btn-submit{
+    border-color: #c570fdcc;
+    background-color: linear-gradient(to top,#c570fd,#e4a7fc);
+}
 button:hover,
 button:focus {
     filter: brightness(1.08);
